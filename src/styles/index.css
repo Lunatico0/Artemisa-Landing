@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  font-family: Josefin Sans, system-ui, Avenir, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@theme {
+  --boxShadow-btn: '0 4px 6px rgba(0,0,0,0.2), 0 1px 2px rgba(0,0,0,0.1)';
+  --boxShadow-btnActive: "0 2px 4px rgba(0,0,0,0.2)";
+  --color-accent: #6d8c54;
+  --color-bgCta: #513427;
+  --color-bgDark: #111111;
+  --color-bgGray: #7a7a79;
+  --color-bgLight: #f9f7f5;
+  --color-bgSVG: #fcefe5;
+  --color-cardDesc: #4b5563;
+  --color-details: #d6d3ce;
+  --color-primary: #c89b3c;
+  --color-secondary: #5a4034;
+  --color-textAccent: #a57b3c;
+  --color-textDark: #100e10;
+  --color-textBrown: #2e1a14;
+  --color-textLight: #f9f7f5;
+  --color-textSVG: #436434;
+  --color-title: #513427;
+  --color-wine: #6a1e2d;
+  --font-primary: 'Josefin Sans', system-ui;
+
+  /*
+  --color-oliva: #6d8c54;
+  --color-olivaHover: #8fbf65;
+  --color-petrolBlue: #2e4a62;
+  --color-petrolBlueHover: #3c6e91;
+  --color-wineHover: #9c2f48;
+
+  --color-fade-start: #c89b3c;
+  --color-fade-mid: #e5c77a;
+  --color-fade-end: #a9741a;
+
+ --color-background: #f4f4f3;
+  --color-accent: #83c66e;
+
+  https://www.realtimecolors.com/dashboard?colors=131205-e5e5d7-9f9d61-f1cd8e-83c66e&fonts=Inter-Inter
+
+  --color-fade-start: #a57b3b;
+  --color-fade-end: #83c66e;
+
+  --color-light: #f4f4f2;
+  --color-dark: #c6c8c2;
+  --color-textPrimary: #4c3023;
+  --color-textSecondary: #513427;
+  --color-accentPrimary: #a57b3c;
+  --color-accentSecondary: #774f19;
+  --color-details: #c6c8c2;
+
+  --color-fade-start: #774f19;
+  --color-fade-mid: #f1cd8e;
+  --color-fade-end: #987232;
+
+  --color-fade: #774f19 → #f1cd8e → #987232; */
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.btn-shadow {
+  box-shadow: 0px 3px 1px -2px rgba(0, 0, 0, 0.2), 0px 2px 2px 0px rgba(0, 0, 0, 0.14), 0px 1px 5px 0px rgba(0, 0, 0, 0.12);
+}
+
+.btn-shadow:hover {
+  box-shadow: 0px 2px 4px -1px rgba(0, 0, 0, 0.2), 0px 4px 5px 0px rgba(0, 0, 0, 0.14), 0px 1px 10px 0px rgba(0, 0, 0, 0.12);
+}
+
+.btn-shadow:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
