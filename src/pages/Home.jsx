@@ -15,7 +15,12 @@ export default function Home() {
       <MakeYourself />
       <About />
       <FAQ />
-      <CallToAction />
+      <CallToAction
+        titulo='¿Listo para empezar tu proyecto?'
+        texto='Contacta con nuestros asesores. Te ayudaremos a elegir el producto ideal y te brindaremos un presupuesto sin compromiso.'
+        boton='Contactar ahora'
+        className='bg-bgCta [& > h2]text-textLight [& > p]:text-textLight/90'
+      />
     </>
   );
 }

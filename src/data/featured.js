@@ -21,6 +21,6 @@ export const featuredProducts = [
     description: "Protege y embellece fachadas con paneles que resisten el clima, sin mantenimiento y con gran durabilidad.",
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD3HvP1vcFUvxf51Yw5R5W0DD2rTIk7CdHjwqhVFrChpgrQGYiv7nE654F2CsxE_R6XIYnxrKVQa9DqFOaJvYK3HPvjhBjL3EAqc8NEeen0F9MX-6yucCXasU6efUGLQ1nRm6ec28Wa42YpmJqdwu2FdaD-NWKGeEb_rVzKl1iiG9y5gkUDYRxSejNIeCTr4UC8Pk7QjcEhuSmn6sZJOY9dC3P7OgBv13n7pfw8DoMllP9vSGB_s0hsqZ_eM2FfXDRJ6vN45DygDdlM",
     title: "Revestimientos para Exterior",
-    link: "instructions",
+    link: "products",
   }
 ]

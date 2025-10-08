@@ -1,10 +1,13 @@
-import { gallery, sections } from '@data/products'
-import BentoShowcase from '../components/ui/BentoShowcase.jsx';
+import { gallery, sections } from '@data/products';
+import BentoShowcase from '@ui/BentoShowcase.jsx';
+import HomeWorkRoundedIcon from '@mui/icons-material/HomeWorkRounded';
+import TaskAltRoundedIcon from '@mui/icons-material/TaskAltRounded';
+import CallToAction from '@sections/cta/CallToAction.jsx';
 
 export default function Products() {
 
   return (
-    <section className="max-w-6xl mx-auto px-6 py-16 space-y-20">
+    <section className="max-w-6xl mx-auto px-6 py-10 space-y-20">
       {/* Intro */}
       <header className="text-center max-w-3xl mx-auto space-y-4">
         <h1 className="text-3xl md:text-4xl font-bold text-textDark">
@@ -21,17 +24,39 @@ export default function Products() {
           key={i}
           className={`flex flex-col md:flex-row gap-10 mb-24 items-stretch md:items-center ${i % 2 !== 0 && "md:flex-row-reverse"}`}
         >
-          <div className="space-y-4 min-w-sm">
-            <h2 className="text-2xl font-semibold text-textDark">
+          <div className="space-y-4 sm:min-w-sm">
+            <h2 className="text-xl md:text-2xl font-semibold text-textDark">
               {sec.title}
             </h2>
-            <p className="text-cardDesc">{sec.description}</p>
-            <ul className="list-disc pl-6 text-sm text-textBrown space-y-1">
-              {sec.bullets.map((b, idx) => (
-                <li key={idx}>{b}</li>
-              ))}
-            </ul>
+            <p className="text-cardDesc text-base md:text-lg">{sec.description}</p>
+
+            {/* Características principales */}
+            <div>
+              <h4 className="flex text-lg md:text-lg font-semibold text-textDark mb-2 gap-x-2">
+                <TaskAltRoundedIcon />
+                Características principales
+              </h4>
+              <ul className="list-disc pl-8 text-sm md:text-base text-textBrown space-y-1">
+                {sec.features.map((f, idx) => (
+                  <li className='md:text-base' key={idx}>{f}</li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Usos posibles */}
+            <div className="mt-4">
+              <h4 className="flex text-lg md:text-lg font-semibold text-textDark mb-2 gap-x-2">
+                <HomeWorkRoundedIcon />
+                Usos posibles
+              </h4>
+              <ul className="list-disc pl-8 text-sm md:text-base text-textBrown space-y-1">
+                {sec.uses.map((u, idx) => (
+                  <li key={idx}>{u}</li>
+                ))}
+              </ul>
+            </div>
           </div>
+
 
           <div className="md:col-span-2">
             <BentoShowcase
@@ -47,7 +72,7 @@ export default function Products() {
 
       {/* Galería de proyectos */}
       <div className="space-y-8 text-center">
-        <h3 className="text-2xl font-semibold text-textDark">
+        <h3 className="text-xl md:text-2xl font-semibold text-textDark">
           Galería de Proyectos
         </h3>
         <p className="text-cardDesc">
@@ -60,27 +85,19 @@ export default function Products() {
               key={i}
               src={img}
               alt={`Proyecto ${i + 1}`}
-              className="rounded-xl object-cover h-48 w-full hover:scale-105 transition-transform"
+              className="rounded-xl object-cover h-48 w-full hover:scale-105 transition-transform duration-300"
             />
           ))}
         </div>
       </div>
 
       {/* CTA final */}
-      <div className="bg-accent/10 rounded-2xl p-10 text-center space-y-4">
-        <h4 className="text-xl font-semibold text-textDark">
-          ¿Interesado en nuestros productos?
-        </h4>
-        <p className="text-cardDesc max-w-md mx-auto">
-          Consultanos para recibir asesoramiento personalizado o solicitar tu presupuesto.
-        </p>
-        <a
-          href="/contacto"
-          className="inline-block px-6 py-3 bg-primary text-textLight font-medium rounded-full hover:bg-primary/90 transition"
-        >
-          Solicitar Presupuesto
-        </a>
-      </div>
+      <CallToAction
+        titulo='¿Interesado en nuestros productos?'
+        texto='Consultanos para recibir asesoramiento personalizado o solicitar tu presupuesto.'
+        boton='Contactar ahora'
+        className='bg-accent/10 [&>h2]:text-textDark [&>p]:text-cardDesc rounded-2xl p-10 text-center space-y-4'
+      />
     </section>
   );
 }

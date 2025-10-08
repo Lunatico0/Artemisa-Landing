@@ -3,10 +3,16 @@ export const sections = [
     title: "Revestimientos para Paredes",
     description:
       "Personaliza tus espacios con revestimientos de PVC de alta resistencia, fáciles de instalar y mantener. Ideales para interiores modernos y elegantes.",
-    bullets: [
+    features: [
       "Construcción liviana y limpia",
       "Resistentes a la humedad",
       "Acabado estético y duradero",
+      "Disponibles en variedad de texturas y colores",
+    ],
+    uses: [
+      "Habitaciones y salas de estar",
+      "Cocinas y baños con alta exposición a la humedad",
+      "Locales comerciales y oficinas modernas",
     ],
     images: [
       "/images/products/pared-1.jpg",
@@ -19,10 +25,16 @@ export const sections = [
     title: "Pisos Vinílicos de PVC",
     description:
       "Aporta calidez y confort con nuestros pisos vinílicos. Disponibles en diversos acabados que imitan madera, cemento o piedra, con máxima durabilidad.",
-    bullets: [
+    features: [
       "Instalación rápida con sistema click",
       "Aislación acústica y térmica",
       "Mantenimiento simple",
+      "Resistentes al tránsito y la humedad",
+    ],
+    uses: [
+      "Dormitorios y espacios de trabajo",
+      "Cocinas, lavaderos y zonas húmedas",
+      "Ambientes con calefacción por losa radiante",
     ],
     images: [
       "/images/products/piso-1.jpg",
@@ -33,24 +45,16 @@ export const sections = [
     title: "Cielorrasos de PVC",
     description:
       "Los cielorrasos de PVC ofrecen terminaciones prolijas, alta durabilidad y cero mantenimiento. Una solución moderna para cualquier ambiente.",
-    bullets: [
+    features: [
       "Fáciles de limpiar",
       "No se deforman ni absorben humedad",
       "Instalación rápida sin obra húmeda",
+      "Ligeros y resistentes al paso del tiempo",
     ],
-    images: [
-      "/images/products/cielo-1.jpg",
-      "/images/products/cielo-2.jpg",
-    ],
-  },
-  {
-    title: "Cielorrasos de PVC",
-    description:
-      "Los cielorrasos de PVC ofrecen terminaciones prolijas, alta durabilidad y cero mantenimiento. Una solución moderna para cualquier ambiente.",
-    bullets: [
-      "Fáciles de limpiar",
-      "No se deforman ni absorben humedad",
-      "Instalación rápida sin obra húmeda",
+    uses: [
+      "Cocinas, baños y pasillos",
+      "Oficinas y espacios comerciales",
+      "Galpones o espacios industriales",
     ],
     images: [
       "/images/products/cielo-1.jpg",
@@ -59,11 +63,11 @@ export const sections = [
   },
 ];
 
+
 export const gallery = [
-  "/images/projects/proyecto1.jpg",
-  "/images/projects/proyecto2.jpg",
-  "/images/projects/proyecto3.jpg",
-  "/images/projects/proyecto4.jpg",
-  "/images/projects/proyecto5.jpg",
-  "/images/projects/proyecto6.jpg",
+  "/images/bento/wallHex.jpg",
+  "/images/bento/wallDimention.webp",
+  "/images/bento/wallDesign.png",
+  "/images/bento/wallOutdoor.jpeg",
+  // "/images/Artemisa.webp",
 ];

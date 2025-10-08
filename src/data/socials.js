@@ -1,6 +1,6 @@
 import InstagramIcon from '@mui/icons-material/Instagram';
 import WhatsAppIcon from '@mui/icons-material/WhatsApp';
-import ForwardToInboxIcon from '@mui/icons-material/ForwardToInbox';
+import ForwardToInboxRoundedIcon from '@mui/icons-material/ForwardToInboxRounded';
 
 export const socials = [
   {
@@ -16,6 +16,6 @@ export const socials = [
   {
     name: 'Email',
     url: 'mailto:contacto@artemisa-pvc.com',
-    icon: ForwardToInboxIcon
+    icon: ForwardToInboxRoundedIcon
   },
 ]

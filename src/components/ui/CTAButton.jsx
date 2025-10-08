@@ -27,6 +27,15 @@ const CTAButton = ({
     );
   }
 
+  if (as === "submit") {
+    return (
+      <button type={as} className={commonClasses}>
+        {Icon && <Icon fontSize={size} aria-hidden="true" />}
+        <span>{content}</span>
+      </button>
+    );
+  }
+
   return (
     <a href={href} rel={rel} target={target} className={commonClasses}>
       {Icon && <Icon fontSize={size} aria-hidden="true" />}

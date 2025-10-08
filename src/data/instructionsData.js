@@ -87,7 +87,7 @@ export const instructionsData = [
     description: "Plantilla y pasos para instalar un estante flotante de forma precisa.",
     category: "Accesorios",
     subcategory: "Estantes",
-    image: "/images/instructions/estante-flotante.jpg",
+    image: "/images/instructions/EstanteriaFlotante.jpg",
     pdf: "/docs/Plantilla Estante Flotante.pdf",
     tools: ["Lápiz", "Nivel", "Destornillador", "Taladro"],
     materials: [

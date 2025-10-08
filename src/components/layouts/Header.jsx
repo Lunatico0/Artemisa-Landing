@@ -43,7 +43,7 @@ export default function Header() {
             className="size-14 lg:size-16 rounded-full"
             src="/images/Artemisa.webp"
           />
-          <span className="text-md lg:text-2xl font-bold font-primary text-title">
+          <span className="text-xl lg:text-2xl font-bold font-primary text-title">
             ARTEMISA
           </span>
         </Link>
