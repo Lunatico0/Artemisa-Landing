@@ -15,10 +15,10 @@ export const sections = [
       "Locales comerciales y oficinas modernas",
     ],
     images: [
-      "/images/products/pared-1.jpg",
-      "/images/products/pared-2.jpg",
-      "/images/products/pared-1.jpg",
-      "/images/products/pared-2.jpg",
+      "/images/products/indoor/UV-Marfil-Gris-Indoor.webp",
+      "/images/products/indoor/UVWithDimentions.webp",
+      "/images/products/indoor/wallDesign.webp",
+      "/images/products/indoor/wallOutdoor.webp",
     ],
   },
   {
@@ -37,8 +37,10 @@ export const sections = [
       "Ambientes con calefacción por losa radiante",
     ],
     images: [
-      "/images/products/piso-1.jpg",
-      "/images/products/piso-2.jpg",
+      "/images/products/floor/vinilicoSY-01.avif",
+      "/images/products/floor/vinilicoLVT.avif",
+      "/images/products/floor/Sandalwood-4mm-SPC.avif",
+      "/images/products/floor/vinilico-SO031.avif",
     ],
   },
   {
@@ -57,17 +59,26 @@ export const sections = [
       "Galpones o espacios industriales",
     ],
     images: [
-      "/images/products/cielo-1.jpg",
-      "/images/products/cielo-2.jpg",
+      "/images/products/ceiling/machimbre.pvcObra.webp",
+      "/images/products/ceiling/autoportante-pielDeNaranja.webp",
+      "/images/products/ceiling/autoportante-microperforado.webp",
+      "/images/products/ceiling/machimbre.pvcMontBlanc.webp",
     ],
   },
 ];
 
 
 export const gallery = [
-  "/images/bento/wallHex.jpg",
-  "/images/bento/wallDimention.webp",
-  "/images/bento/wallDesign.png",
-  "/images/bento/wallOutdoor.jpeg",
-  // "/images/Artemisa.webp",
+  "/images/products/indoor/UV-Marfil-Gris-Indoor.webp",
+  "/images/products/indoor/UVWithDimentions.webp",
+  "/images/products/indoor/wallDesign.webp",
+  "/images/products/indoor/wallOutdoor.webp",
+  "/images/products/floor/vinilicoSY-01.avif",
+  "/images/products/floor/vinilicoLVT.avif",
+  "/images/products/floor/Sandalwood-4mm-SPC.avif",
+  "/images/products/floor/vinilico-SO031.avif",
+  "/images/products/ceiling/machimbre.pvcObra.webp",
+  "/images/products/ceiling/autoportante-pielDeNaranja.webp",
+  "/images/products/ceiling/autoportante-microperforado.webp",
+  "/images/products/ceiling/machimbre.pvcMontBlanc.webp",
 ];
