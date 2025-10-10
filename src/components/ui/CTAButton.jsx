@@ -15,7 +15,7 @@ const CTAButton = ({
   text = "text-textLight",
 }) => {
   const commonClasses = `
-    gap-2 rounded-full font-primary transition-all duration-200 ease-in-out ${padding} ${background} ${hover} ${text} btn-shadow cursor-pointer ${className}
+    gap-2 rounded-full font-primary transition-all duration-200 ease-in-out ${padding} ${background} ${hover} ${text} ${as !== 'pill' ? 'btn-shadow' : 'pill-shadow'}  cursor-pointer ${className}
   `;
 
   if (as === "Link") {
@@ -24,6 +24,15 @@ const CTAButton = ({
         {Icon && <Icon fontSize={size} aria-hidden="true" />}
         <span>{content}</span>
       </Link>
+    );
+  }
+
+  if (as === "pill") {
+    return (
+      <p className={commonClasses}>
+        {Icon && <Icon fontSize={size} aria-hidden="true" />}
+        <span>{content}</span>
+      </p>
     );
   }
 

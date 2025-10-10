@@ -49,6 +49,7 @@ export default function InstructionDetail() {
                   hover="hover:bg-transparent"
                   padding='px-4 py-2'
                   text="text-textDark"
+                  as='pill'
                 />
               </li>
             ))}

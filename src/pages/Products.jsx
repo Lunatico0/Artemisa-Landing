@@ -60,11 +60,7 @@ export default function Products() {
 
           <div className="md:col-span-2">
             <BentoShowcase
-              imageTopLeft="/images/bento/wallHex.jpg"
-              imageTopRight="/images/bento/wallDimention.webp"
-              imageBottomLeft="/images/bento/wallDesign.png"
-              imageBottomRight="/images/bento/wallOutdoor.jpeg"
-              logoUrl="/images/Artemisa.webp"
+              images={sec.images}
             />
           </div>
         </div>
